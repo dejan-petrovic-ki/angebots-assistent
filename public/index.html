@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KI-Angebots-Assistent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopf">
+    <div class="kopf-inner">
+      <div>
+        <h1>KI-Angebots-Assistent</h1>
+        <p class="unter" id="firma">Demo</p>
+      </div>
+      <span id="modus" class="modus">…</span>
+    </div>
+  </header>
+
+  <main>
+    <ol class="ablauf" id="ablauf">
+      <li data-schritt="1"><b>Anfrage lesen</b><span class="wer ki">KI</span></li>
+      <li data-schritt="2"><b>Artikel zuordnen</b><span class="wer ki">KI</span></li>
+      <li data-schritt="3"><b>Preise &amp; Termine</b><span class="wer code">Code</span></li>
+      <li data-schritt="4"><b>Prüfen &amp; freigeben</b><span class="wer mensch">Mensch</span></li>
+      <li data-schritt="5"><b>Angebot &amp; E-Mail</b><span class="wer code">Code + KI</span></li>
+    </ol>
+
+    <!-- 1. Anfrage -->
+    <section class="karte" id="eingabe">
+      <h2><span class="nr">1</span> Kundenanfrage</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab aktiv" data-tab="beispiel">Beispiel-Anfrage</button>
+        <button class="tab" data-tab="upload">PDF hochladen</button>
+        <button class="tab" data-tab="text">Text einfügen</button>
+      </div>
+      <div class="tab-inhalt" data-inhalt="beispiel">
+        <div id="beispiele" class="beispiele"></div>
+      </div>
+      <div class="tab-inhalt versteckt" data-inhalt="upload">
+        <label class="drop" id="drop">
+          <input type="file" id="datei" accept="application/pdf" hidden>
+          <span id="drop-text">PDF hierher ziehen oder <u>auswählen</u></span>
+        </label>
+      </div>
+      <div class="tab-inhalt versteckt" data-inhalt="text">
+        <textarea id="text" rows="8" placeholder="E-Mail oder Anfrage hier einfügen …"></textarea>
+      </div>
+      <div class="aktionen">
+        <button id="analysieren" class="knopf">Anfrage analysieren</button>
+        <span id="lade" class="lade versteckt"><span class="spinner"></span><span id="lade-text">Claude liest die Anfrage …</span></span>
+      </div>
+      <p id="fehler" class="fehler versteckt"></p>
+    </section>
+
+    <!-- 2. Prüfung -->
+    <section class="karte versteckt" id="pruefung">
+      <h2><span class="nr">2</span> Erkannte Anfrage prüfen</h2>
+      <div class="kunde-raster">
+        <div class="kunde" id="kunde"></div>
+        <div class="zusammenfassung">
+          <h3>Zusammenfassung</h3>
+          <p id="zusammenfassung"></p>
+          <div id="unklarheiten-box" class="versteckt">
+            <h3>Mit dem Kunden zu klären</h3>
+            <ul id="unklarheiten"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabelle-wrap">
+        <table class="tabelle">
+          <thead>
+            <tr>
+              <th>Pos</th><th>Kundenwunsch</th><th>Zugeordneter Artikel</th><th class="r">Menge</th>
+              <th class="r">€/Stk</th><th class="r">Gesamt</th><th>Liefertermin</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="positionen"></tbody>
+          <tfoot id="summen"></tfoot>
+        </table>
+      </div>
+
+      <div class="aktionen">
+        <button id="angebot" class="knopf">Angebot erstellen</button>
+        <span id="angebot-info" class="info"></span>
+        <span id="lade2" class="lade versteckt"><span class="spinner"></span>Angebot und E-Mail werden erstellt …</span>
+      </div>
+      <p class="meta" id="meta"></p>
+    </section>
+
+    <!-- 3. Ergebnis -->
+    <section class="karte versteckt" id="ergebnis">
+      <h2><span class="nr">3</span> Angebot <span id="angebot-nr"></span></h2>
+      <div class="ergebnis-raster">
+        <div>
+          <iframe id="pdf" title="Angebot als PDF"></iframe>
+          <a id="pdf-link" class="knopf zweit" target="_blank" download>PDF herunterladen</a>
+        </div>
+        <div>
+          <h3>Antwort-E-Mail (Entwurf)</h3>
+          <p id="mail-hinweis" class="info versteckt"></p>
+          <textarea id="mail" rows="18"></textarea>
+          <button id="kopieren" class="knopf zweit">E-Mail kopieren</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">Demo-Projekt · Muster Präzisionstechnik GmbH ist eine erfundene Beispielfirma · KI: Claude (Anthropic)</footer>
+  <script src="app.js"></script>
+</body>
+</html>

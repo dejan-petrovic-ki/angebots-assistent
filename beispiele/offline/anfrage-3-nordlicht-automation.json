@@ -1,0 +1,63 @@
+{
+  "kunde": {
+    "firma": "Nordlicht Automation GmbH",
+    "ansprechpartner": "Sara Lindqvist",
+    "email": "s.lindqvist@nordlicht-automation.example",
+    "telefon": "040 000000-310",
+    "adresse": "Hafenstraße 40, 20000 Musterhafen"
+  },
+  "anfrage_referenz": "NA-77812 – EILT Ersatzteile Linie 3",
+  "anfrage_datum": "2026-12-11",
+  "positionen": [
+    {
+      "pos": 1,
+      "beschreibung_kunde": "Welle d=20, L=200, geschliffen",
+      "menge": 60,
+      "einheit": "Stk",
+      "material_kunde": "1.4301",
+      "abmessungen_kunde": "Ø20 x 200 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "DW-1020-200",
+      "zuordnung_sicherheit": "mittel",
+      "zuordnung_begruendung": "Maße passen, aber der Artikel ist aus 1.4305 statt dem gewünschten 1.4301; Kunde akzeptiert eine Alternative.",
+      "material_abweichung": true,
+      "wunschtermin": "2026-12-18",
+      "wunschtermin_original": "spätestens Freitag, 18.12.2026"
+    },
+    {
+      "pos": 2,
+      "beschreibung_kunde": "Bolzen 10 x 60, gehärtet, mit Einstich",
+      "menge": 25,
+      "einheit": "Stk",
+      "material_kunde": "gehärtet",
+      "abmessungen_kunde": "Ø10 x 60 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "BZ-1060-H",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße, Härtung und Einstich stimmen überein.",
+      "material_abweichung": false,
+      "wunschtermin": "2026-12-18",
+      "wunschtermin_original": "spätestens Freitag, 18.12.2026"
+    },
+    {
+      "pos": 3,
+      "beschreibung_kunde": "Flansch 80 x 80, Bohrung 50, Stahl verzinkt",
+      "menge": 120,
+      "einheit": "Stk",
+      "material_kunde": "Stahl verzinkt",
+      "abmessungen_kunde": "80 x 80 mm, Bohrung Ø50",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "FL-8050-ST",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße, Bohrung und verzinkter Stahl S355 passen.",
+      "material_abweichung": false,
+      "wunschtermin": "2026-12-18",
+      "wunschtermin_original": "spätestens Freitag, 18.12.2026"
+    }
+  ],
+  "unklarheiten": [
+    "Welle: 1.4301 nicht als Standard verfügbar – 1.4305 als Alternative anbieten und bestätigen lassen.",
+    "Eilauftrag wegen Maschinenstillstand: Teillieferung der verfügbaren Mengen anbieten."
+  ],
+  "zusammenfassung": "Nordlicht Automation braucht wegen eines Maschinenstillstands dringend Wellen, Bolzen und Flansche bis 18.12.2026."
+}

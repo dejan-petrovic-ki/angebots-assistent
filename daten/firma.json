@@ -1,0 +1,17 @@
+{
+  "hinweis": "Erfundene Beispielfirma für die Demo",
+  "name": "Muster Präzisionstechnik GmbH",
+  "strasse": "Industriestraße 12",
+  "ort": "78000 Musterstadt",
+  "telefon": "+49 7720 000000",
+  "email": "vertrieb@muster-praezision.example",
+  "web": "www.muster-praezision.example",
+  "ansprechpartner": "Vertriebsinnendienst",
+  "mwst_prozent": 19,
+  "mindermenge_stueck": 50,
+  "mindermengenzuschlag_eur": 45,
+  "versand_tage": 2,
+  "angebot_gueltig_tage": 30,
+  "zahlungsbedingungen": "30 Tage netto, 2 % Skonto bei Zahlung innerhalb von 10 Tagen",
+  "lieferbedingungen": "Ab Werk (EXW), Verpackung inklusive"
+}

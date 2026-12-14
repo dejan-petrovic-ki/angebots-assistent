@@ -1,0 +1,77 @@
+{
+  "kunde": {
+    "firma": "Beispiel Anlagenbau GmbH",
+    "ansprechpartner": "Lena Hofmeister",
+    "email": "l.hofmeister@beispiel-anlagenbau.example",
+    "telefon": "0761 000 000-21",
+    "adresse": "Am Werkpark 7, 79000 Beispielstadt"
+  },
+  "anfrage_referenz": "ANF-2026-1187",
+  "anfrage_datum": "2026-12-10",
+  "positionen": [
+    {
+      "pos": 1,
+      "beschreibung_kunde": "Präzisionswelle Ø20 x 150 mm, h6",
+      "menge": 480,
+      "einheit": "Stk",
+      "material_kunde": "1.4305",
+      "abmessungen_kunde": "Ø20 x 150 mm",
+      "artikel_nr_kunde": "DW-1020-150",
+      "zuordnung_artikel_nr": "DW-1020-150",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Kunde nennt die Artikelnummer; Maße und Werkstoff stimmen überein.",
+      "material_abweichung": false,
+      "wunschtermin": "2027-01-15",
+      "wunschtermin_original": "spätestens 15.01.2027"
+    },
+    {
+      "pos": 2,
+      "beschreibung_kunde": "Lagerbuchse Ø15/Ø25 x 30 mm",
+      "menge": 1000,
+      "einheit": "Stk",
+      "material_kunde": "CuSn8",
+      "abmessungen_kunde": "Ø15/Ø25 x 30 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "BU-1525-030",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Abmessungen und Werkstoff CuSn8 stimmen exakt überein.",
+      "material_abweichung": false,
+      "wunschtermin": "2027-01-15",
+      "wunschtermin_original": "spätestens 15.01.2027"
+    },
+    {
+      "pos": 3,
+      "beschreibung_kunde": "Distanzhülse Ø8,2/Ø16 x 20 mm, eloxiert",
+      "menge": 2500,
+      "einheit": "Stk",
+      "material_kunde": "Alu 6082",
+      "abmessungen_kunde": "Ø8,2/Ø16 x 20 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "DH-0816-020",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße, Aluminium EN AW-6082 und Eloxierung stimmen überein.",
+      "material_abweichung": false,
+      "wunschtermin": "2027-01-15",
+      "wunschtermin_original": "spätestens 15.01.2027"
+    },
+    {
+      "pos": 4,
+      "beschreibung_kunde": "Anschraubflansch 60 x 60 mm, Bohrung Ø40",
+      "menge": 40,
+      "einheit": "Stk",
+      "material_kunde": "Aluminium",
+      "abmessungen_kunde": "60 x 60 mm, Bohrung Ø40",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "FL-6040-AL",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße und Bohrung passen; Aluminium entspricht EN AW-6082 des Artikels.",
+      "material_abweichung": false,
+      "wunschtermin": "2027-01-15",
+      "wunschtermin_original": "spätestens 15.01.2027"
+    }
+  ],
+  "unklarheiten": [
+    "Kunde wünscht Lieferung frei Haus – unsere Standardkondition ist ab Werk (EXW). Frachtkosten klären."
+  ],
+  "zusammenfassung": "Beispiel Anlagenbau fragt vier Standard-Drehteile (Welle, Buchse, Distanzhülse, Flansch) mit Liefertermin spätestens 15.01.2027 an und bittet um Staffelpreise."
+}

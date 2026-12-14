@@ -1,0 +1,79 @@
+{
+  "kunde": {
+    "firma": "Testmann Fördertechnik GmbH",
+    "ansprechpartner": "Markus Testmann",
+    "email": "m.testmann@testmann-foerdertechnik.example",
+    "telefon": "0170 0000000",
+    "adresse": "Gewerbering 3, 72000 Probedorf"
+  },
+  "anfrage_referenz": "Förderband-Projekt „FB-Nord“",
+  "anfrage_datum": "2026-12-11",
+  "positionen": [
+    {
+      "pos": 1,
+      "beschreibung_kunde": "Antriebswelle Ø25 x 200 mm mit Passfedernut (Probeaufbau)",
+      "menge": 150,
+      "einheit": "Stk",
+      "material_kunde": "C45",
+      "abmessungen_kunde": "Ø25 x 200 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "DW-2025-200",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße, Passfedernut und Werkstoff C45 stimmen exakt überein.",
+      "material_abweichung": false,
+      "wunschtermin": "2026-12-25",
+      "wunschtermin_original": "noch vor Weihnachten (KW 52)"
+    },
+    {
+      "pos": 2,
+      "beschreibung_kunde": "Bolzen 12 x 80, gehärtet, mit Querbohrung – Jahresbedarf ca. 2.000 Stk in Losen",
+      "menge": null,
+      "einheit": "Stk",
+      "material_kunde": "gehärtet",
+      "abmessungen_kunde": "Ø12 x 80 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "BZ-1280-H",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße, Härtung und Querbohrung passen zum Artikel.",
+      "material_abweichung": false,
+      "wunschtermin": null,
+      "wunschtermin_original": null
+    },
+    {
+      "pos": 3,
+      "beschreibung_kunde": "Spannhebel nach Zeichnung TF-4471",
+      "menge": 60,
+      "einheit": "Stk",
+      "material_kunde": null,
+      "abmessungen_kunde": null,
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": null,
+      "zuordnung_sicherheit": "niedrig",
+      "zuordnung_begruendung": "Sonderteil nach Kundenzeichnung – kein Standardartikel; Zeichnung liegt noch nicht vor.",
+      "material_abweichung": false,
+      "wunschtermin": null,
+      "wunschtermin_original": null
+    },
+    {
+      "pos": 4,
+      "beschreibung_kunde": "Gewindezapfen M8 x 30, V2A",
+      "menge": 300,
+      "einheit": "Stk",
+      "material_kunde": "V2A",
+      "abmessungen_kunde": "M8 x 30 mm",
+      "artikel_nr_kunde": null,
+      "zuordnung_artikel_nr": "GZ-M8-030",
+      "zuordnung_sicherheit": "hoch",
+      "zuordnung_begruendung": "Maße passen; V2A entspricht 1.4305 laut Artikelstamm.",
+      "material_abweichung": false,
+      "wunschtermin": null,
+      "wunschtermin_original": "mit der normalen Lieferung"
+    }
+  ],
+  "unklarheiten": [
+    "Bolzen: Jahresbedarf ca. 2.000 Stück – Losgröße und Abrufrhythmus für den Rahmenvertrag klären.",
+    "Spannhebel: Zeichnung TF-4471 fehlt noch – Angebot erst nach Erhalt möglich.",
+    "Wellen: Lieferung vor Weihnachten gewünscht – Teil- oder Expresslieferung abstimmen."
+  ],
+  "zusammenfassung": "Testmann Fördertechnik benötigt Teile für ein neues Förderband: Wellen eilig vor Weihnachten, Bolzen als Jahresbedarf, ein Sonderteil nach Zeichnung und Gewindezapfen."
+}
